@@ -1,0 +1,20 @@
+# Optimization and backup files
+OPTIMIZATION_REPORT.md
+OPTIMIZATIONS_APPLIED.md
+*.backup
+*.bak
+*.BACKUP.lua
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Data backups
+data/*.backup
